@@ -12,21 +12,24 @@ function Hero() {
       id="home"
       className="relative min-h-screen flex items-center overflow-hidden"
     >
-      {/* Glow Effects */}
-      <div className="absolute top-0 left-0 w-[250px] h-[250px] bg-cyan-500/10 blur-[60px] rounded-full" />
+      {/* Background Glow */}
+      <div className="absolute top-0 left-0 w-[250px] h-[250px] bg-cyan-500/10 blur-[80px] rounded-full" />
 
-      <div className="absolute bottom-0 right-0 w-[250px] h-[250px] bg-purple-500/10 blur-[60px] rounded-full" />
+      <div className="absolute bottom-0 right-0 w-[250px] h-[250px] bg-purple-500/10 blur-[80px] rounded-full" />
 
       <div className="max-w-6xl mx-auto w-full px-5 md:px-8 pt-20 relative z-10">
+
         <div className="grid lg:grid-cols-2 gap-10 items-center">
 
-          {/* LEFT SECTION */}
+          {/* LEFT */}
           <div>
-            <p className="text-cyan-400 text-base md:text-lg mb-4">
+
+            <p className="text-cyan-400 text-sm md:text-base mb-3">
               👋 Hi, I'm
             </p>
 
             <h1 className="font-bold leading-none">
+
               <span className="block text-white text-4xl md:text-5xl lg:text-6xl">
                 Abhishek
               </span>
@@ -34,9 +37,12 @@ function Hero() {
               <span className="block text-cyan-400 text-4xl md:text-5xl lg:text-6xl mt-2">
                 Chaudhari
               </span>
+
             </h1>
 
-            <div className="mt-5 text-purple-400 text-xl md:text-2xl font-semibold min-h-[50px]">
+            {/* Type Animation */}
+            <div className="mt-5 text-lg md:text-xl lg:text-2xl font-semibold text-purple-400 min-h-[40px]">
+
               <TypeAnimation
                 sequence={[
                   "Java Backend Developer",
@@ -51,20 +57,30 @@ function Hero() {
                 speed={50}
                 repeat={Infinity}
               />
+
             </div>
 
-            <p className="mt-5 text-gray-300 text-base max-w-xl leading-8">
+            <p className="mt-5 text-gray-300 text-sm md:text-base leading-7 max-w-xl">
               Building scalable backend systems, secure APIs,
               microservices and AI-powered applications using
               Spring Boot, React, RabbitMQ, Docker and modern
               cloud technologies.
             </p>
 
-            {/* BUTTONS */}
+            {/* Buttons */}
             <div className="flex flex-wrap gap-4 mt-8">
+
               <a
                 href="#projects"
-                className="border-2 border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-black px-6 py-3 rounded-xl transition-all duration-300"
+                className="
+                  px-6 py-3
+                  rounded-xl
+                  border-2 border-cyan-400
+                  text-cyan-400
+                  hover:bg-cyan-400
+                  hover:text-black
+                  transition-all duration-300
+                "
               >
                 View Projects
               </a>
@@ -72,20 +88,38 @@ function Hero() {
               <a
                 href="/Abhishek_Chaudhari_Resume.pdf"
                 download
-                className="border-2 border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-black px-6 py-3 rounded-xl transition-all duration-300"
+                className="
+                  px-6 py-3
+                  rounded-xl
+                  border-2 border-cyan-400
+                  text-cyan-400
+                  hover:bg-cyan-400
+                  hover:text-black
+                  transition-all duration-300
+                "
               >
                 Download Resume
               </a>
+
             </div>
 
-            {/* SOCIAL ICONS */}
+            {/* Social Icons */}
             <div className="flex gap-4 mt-8">
 
               <a
                 href="https://github.com/chaudhariabhishek537-pixel"
                 target="_blank"
                 rel="noreferrer"
-                className="w-12 h-12 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center text-xl hover:border-cyan-400 hover:text-cyan-400 transition-all duration-300"
+                className="
+                  w-11 h-11
+                  rounded-full
+                  bg-slate-900
+                  border border-slate-700
+                  flex items-center justify-center
+                  hover:bg-emerald-500
+                  hover:text-black
+                  transition-all duration-300
+                "
               >
                 <FaGithub />
               </a>
@@ -94,14 +128,33 @@ function Hero() {
                 href="https://www.linkedin.com/in/abhishek-chaudhari-039741354"
                 target="_blank"
                 rel="noreferrer"
-                className="w-12 h-12 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center text-xl hover:border-cyan-400 hover:text-cyan-400 transition-all duration-300"
+                className="
+                  w-11 h-11
+                  rounded-full
+                  bg-slate-900
+                  border border-slate-700
+                  flex items-center justify-center
+                  hover:bg-cyan-500
+                  hover:text-black
+                  transition-all duration-300
+                "
               >
                 <FaLinkedinIn />
               </a>
 
               <a
                 href="mailto:chaudhariabhishek537@gmail.com"
-                className="w-12 h-12 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center text-xl text-red-500 hover:border-red-500 transition-all duration-300"
+                className="
+                  w-11 h-11
+                  rounded-full
+                  bg-slate-900
+                  border border-slate-700
+                  flex items-center justify-center
+                  text-red-500
+                  hover:bg-red-500
+                  hover:text-white
+                  transition-all duration-300
+                "
               >
                 <SiGmail />
               </a>
@@ -110,27 +163,39 @@ function Hero() {
                 href="https://wa.me/918999964541"
                 target="_blank"
                 rel="noreferrer"
-                className="w-12 h-12 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center text-xl text-green-500 hover:border-green-500 transition-all duration-300"
+                className="
+                  w-11 h-11
+                  rounded-full
+                  bg-slate-900
+                  border border-slate-700
+                  flex items-center justify-center
+                  text-green-500
+                  hover:bg-green-500
+                  hover:text-white
+                  transition-all duration-300
+                "
               >
                 <FaWhatsapp />
               </a>
 
             </div>
+
           </div>
 
-          {/* RIGHT SECTION */}
-          <div className="relative flex justify-center items-center mt-10 lg:mt-0">
+          {/* RIGHT */}
+          <div className="flex justify-center lg:justify-end">
 
             <img
               src="/Abhishek.webp"
               alt="Abhishek"
-              className="hero-image"
               loading="eager"
+              className="relative z-10 w-[280px] md:w-[420px] lg:w-[550px] object-contain drop-shadow-[0_0_40px_rgba(34,211,238,0.7)]"
             />
 
           </div>
 
         </div>
+
       </div>
     </section>
   );
